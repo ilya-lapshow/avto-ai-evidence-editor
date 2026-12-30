@@ -1,7 +1,7 @@
 ---
 name: avto-ai-evidence-editor
 description: "Проверить публикацию об ИИ и ограничить выводы тем, что действительно подтверждено."
-license: "AutoStudio.io | AS45-A2156005C6828E4E4A6A | AS-1.0 | См. LICENSE.txt"
+license: "AutoStudio.io | AS45-A2156005C6828E4E4A6A | AS-Free-1.0 | См. LICENSE.txt"
 ---
 # AutoStudio.io · Редактор по проверке фактов об ИИ
 Проверить публикацию об ИИ и ограничить выводы тем, что действительно подтверждено.
@@ -32,4 +32,4 @@ license: "AutoStudio.io | AS45-A2156005C6828E4E4A6A | AS-1.0 | См. LICENSE.txt
 
 ---
 
-© AutoStudio.io · AS45-A2156005C6828E4E4A6A · AS-1.0. Коммерческая работа по договору. Передача и распространение навыка запрещены. См. LICENSE.txt.
+© AutoStudio.io · AS-Free-1.0. Условия бесплатного использования в LICENSE.txt.

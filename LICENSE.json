@@ -1,7 +1,7 @@
 {
   "id": "AS45-A2156005C6828E4E4A6A",
   "holder": "AutoStudio.io",
-  "edition": "AS-1.0",
+  "edition": "AS-Free-1.0",
   "product": "AutoStudio.io · Редактор по проверке фактов об ИИ",
   "agent": "avto-ai-evidence-editor",
   "version": "2026.12.15.2",
@@ -10,6 +10,11 @@
   "transfer": false,
   "redistribution": false,
   "sublicensing": false,
-  "licensee": "individual-order",
-  "terms_sha256": "dcdde68292b3a3b3baa76499b49fdfe2d1dd36895136b5bde1b7d60d7b177ff9"
+  "licensee": "public",
+  "terms_sha256": "90e9e69c9d779bac5dbcb11abfb03a7d6cd5d2f3082739b91ff5845968c49f38",
+  "personal_use": true,
+  "business_use": true,
+  "fee_required": false,
+  "attribution": true,
+  "resale": false
 }
